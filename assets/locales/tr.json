@@ -740,6 +740,7 @@
   "STARLINK_MODE_LOCAL_DESC": "Starlink aktarıcısı bu cihazla aynı Wi-Fi / LAN ağında. Uygulamanın bulmasını sağlayın veya adresini girin.",
   "STARLINK_AUTO_FIND": "Otomatik Bul",
   "STARLINK_FIND": "Bul",
+  "STARLINK_LOCAL_NETWORK_NOT_ALLOWED": "Ağınızdaki bir Starlink aktarıcısını bulmak veya ona ulaşmak için {appName} uygulamasına \"Yakındaki cihazlar\" iznini verin.",
   "NOT_IMPLEMENTED_YET": "Henüz uygulanmadı.",
   "RESTORE_PREMIUM": "Aboneliği Geri Yükle",
   "CODE_REFUSED_EXPIRED_NOTICE": "Bu kodun süresi {date} tarihinde doldu. Saklanıyor; süresi uzatılırsa otomatik olarak tekrar çalışacaktır.",

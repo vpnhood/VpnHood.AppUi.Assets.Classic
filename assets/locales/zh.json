@@ -740,6 +740,7 @@
   "STARLINK_MODE_LOCAL_DESC": "星链中继与此设备处于同一 Wi-Fi 或局域网。让应用自动查找或手动输入其地址。",
   "STARLINK_AUTO_FIND": "自动查找",
   "STARLINK_FIND": "查找",
+  "STARLINK_LOCAL_NETWORK_NOT_ALLOWED": "如需查找或连接您网络中的星链中继，请为 {appName} 开启“附近的设备”权限。",
   "NOT_IMPLEMENTED_YET": "功能开发中。",
   "RESTORE_PREMIUM": "恢复高级版",
   "CODE_REFUSED_EXPIRED_NOTICE": "此代码已于 {date} 过期。已为您保留——若后续延长有效期，将自动恢复使用。",

@@ -740,6 +740,7 @@
   "STARLINK_MODE_LOCAL_DESC": "Le relais Starlink est sur le même Wi-Fi/LAN. Laissez l'appli le trouver ou entrez son adresse.",
   "STARLINK_AUTO_FIND": "Recherche auto",
   "STARLINK_FIND": "Rechercher",
+  "STARLINK_LOCAL_NETWORK_NOT_ALLOWED": "Pour trouver ou joindre un relais Starlink sur votre réseau, accordez à {appName} l'autorisation « Appareils à proximité ».",
   "NOT_IMPLEMENTED_YET": "Bientôt disponible.",
   "RESTORE_PREMIUM": "Restaurer Premium",
   "CODE_REFUSED_EXPIRED_NOTICE": "Ce code a expiré le {date}. Il est conservé : s'il est prolongé, il fonctionnera à nouveau automatiquement.",

@@ -740,6 +740,7 @@
   "STARLINK_MODE_LOCAL_DESC": "جهاز Starlink متصل بنفس شبكة الواي فاي أو الشبكة المحلية لهذا الجهاز. دع التطبيق يعثر عليه أو أدخل عنوانه.",
   "STARLINK_AUTO_FIND": "بحث تلقائي",
   "STARLINK_FIND": "بحث",
+  "STARLINK_LOCAL_NETWORK_NOT_ALLOWED": "للعثور على وسيط Starlink في شبكتك أو الوصول إليه، امنح {appName} إذن «الأجهزة المجاورة».",
   "NOT_IMPLEMENTED_YET": "غير متوفر حالياً.",
   "RESTORE_PREMIUM": "استعادة النسخة المدفوعة",
   "CODE_REFUSED_EXPIRED_NOTICE": "انتهت صلاحية هذا الرمز في {date}. تم الاحتفاظ به — إذا تم تمديده، فسيعمل تلقائياً مرة أخرى.",

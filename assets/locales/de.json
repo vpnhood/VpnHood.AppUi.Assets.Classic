@@ -740,6 +740,7 @@
   "STARLINK_MODE_LOCAL_DESC": "Das Starlink-Relay ist im selben WLAN/LAN wie dieses Gerät. Automatisch suchen oder Adresse eingeben.",
   "STARLINK_AUTO_FIND": "Automatisch suchen",
   "STARLINK_FIND": "Suchen",
+  "STARLINK_LOCAL_NETWORK_NOT_ALLOWED": "Um ein Starlink-Relay in Ihrem Netzwerk zu finden oder zu erreichen, lassen Sie für {appName} „Geräte in der Nähe“ zu.",
   "NOT_IMPLEMENTED_YET": "Noch nicht verfügbar.",
   "RESTORE_PREMIUM": "Premium wiederherstellen",
   "CODE_REFUSED_EXPIRED_NOTICE": "Dieser Code ist am {date} abgelaufen. Er bleibt gespeichert – nach einer Verlängerung funktioniert er automatisch wieder.",
