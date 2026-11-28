@@ -65,7 +65,7 @@ function Get-ImageNames([string] $folder, [string] $pattern) {
     }
 }
 $uiDir = Join-Path $PSScriptRoot "../VpnHood.AppUi.Avalonia.Classic";
-$appsDir = Join-Path $PSScriptRoot "../../Apps";
+$appsDir = Join-Path $PSScriptRoot "../../../apps";
 $imageNames = @(Get-ImageNames $uiDir '"(?:images/)?([\w.-]+\.(?:webp|png|svg|mp4))"') + @(Get-ImageNames $appsDir '"images/([\w.-]+\.(?:webp|png|svg|mp4))"');
 $missingImages = @($imageNames | Sort-Object -Unique | Where-Object { !(Test-Path (Join-Path $assetsDir "images/$_")) });
 if ($missingImages.Count -gt 0) { throw "The UI asks for images this store has not: $($missingImages -join ', ')."; }
