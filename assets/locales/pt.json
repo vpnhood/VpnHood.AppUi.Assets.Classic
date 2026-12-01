@@ -251,6 +251,7 @@
   "KILL_SWITCH_HOW_TO_TURN_ON_STEP_2": "Encontre <strong>{appName}</strong> e toque em <span class=\"text-label-large\">{icon}</span>",
   "KILL_SWITCH_HOW_TO_TURN_ON_STEP_3": "Ative <strong>VPN sempre ativa</strong> e <strong>Bloquear ligações sem VPN</strong>",
   "KILL_SWITCH_BLOCKING_MSG": "O Kill Switch está a bloquear a Internet.",
+  "SYSTEM_PROXY_MSG": "O Windows tem um proxy configurado. As apps que o utilizam podem ligar-se através dele em vez da VPN.",
   "KILL_SWITCH_WAY_OUT_WINDOWS": "Se o {appName} não abrir enquanto a Internet estiver bloqueada, abra o menu Iniciar e escolha \"{shortcutName}\". Desinstalar o {appName} também o desativa.",
   "KILL_SWITCH_WAY_OUT_LINUX": "Se o {appName} não abrir enquanto a Internet estiver bloqueada, clique com o botão direito do rato em {appName} no menu de aplicações e escolha \"{actionName}\" ou execute: {command}. Desinstalar o {appName} também o desativa.",
   "KILL_SWITCH_OFF_DESC": "Nunca bloqueia o acesso à Internet.",

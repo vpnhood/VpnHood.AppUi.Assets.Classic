@@ -251,6 +251,7 @@
   "KILL_SWITCH_HOW_TO_TURN_ON_STEP_2": "Найдите <strong>{appName}</strong> и нажмите <span class=\"text-label-large\">{icon}</span>",
   "KILL_SWITCH_HOW_TO_TURN_ON_STEP_3": "Включите <strong>Always-on VPN</strong> и <strong>Блокировать соединения без VPN</strong>",
   "KILL_SWITCH_BLOCKING_MSG": "Kill Switch блокирует интернет.",
+  "SYSTEM_PROXY_MSG": "В Windows настроен прокси. Приложения, которые его используют, могут подключаться через него, а не через VPN.",
   "KILL_SWITCH_WAY_OUT_WINDOWS": "Если {appName} не открывается, пока интернет заблокирован, откройте меню «Пуск» и выберите «{shortcutName}». Удаление {appName} также отключает его.",
   "KILL_SWITCH_WAY_OUT_LINUX": "Если {appName} не открывается, пока интернет заблокирован, щёлкните правой кнопкой мыши по {appName} в меню приложений и выберите «{actionName}» или выполните: {command}. Удаление {appName} также отключает его.",
   "KILL_SWITCH_OFF_DESC": "Никогда не блокирует доступ в интернет.",

@@ -251,6 +251,7 @@
   "KILL_SWITCH_HOW_TO_TURN_ON_STEP_2": "ابحث عن <strong>{appName}</strong> واضغط على <span class=\"text-label-large\">{icon}</span>",
   "KILL_SWITCH_HOW_TO_TURN_ON_STEP_3": "فعّل <strong>Always-on VPN</strong> و<strong>حظر الاتصالات بدون VPN</strong>",
   "KILL_SWITCH_BLOCKING_MSG": "يحظر Kill Switch الوصول إلى الإنترنت.",
+  "SYSTEM_PROXY_MSG": "تم ضبط بروكسي في Windows. قد تتصل التطبيقات التي تستخدمه عبره بدلًا من الـ VPN.",
   "KILL_SWITCH_WAY_OUT_WINDOWS": "إذا لم يُفتح {appName} أثناء حظر الإنترنت، فافتح قائمة ابدأ واختر \"{shortcutName}\". يؤدي إلغاء تثبيت {appName} أيضًا إلى إيقافه.",
   "KILL_SWITCH_WAY_OUT_LINUX": "إذا لم يُفتح {appName} أثناء حظر الإنترنت، فانقر بزر الماوس الأيمن على {appName} في قائمة التطبيقات واختر \"{actionName}\"، أو شغّل: {command}. يؤدي إلغاء تثبيت {appName} أيضًا إلى إيقافه.",
   "KILL_SWITCH_OFF_DESC": "لا يحظر الوصول إلى الإنترنت أبدًا.",

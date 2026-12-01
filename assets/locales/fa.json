@@ -251,6 +251,7 @@
   "KILL_SWITCH_HOW_TO_TURN_ON_STEP_2": "<strong>{appName}</strong> را پیدا کنید و <span class=\"text-label-large\">{icon}</span> را فشار دهید",
   "KILL_SWITCH_HOW_TO_TURN_ON_STEP_3": "<strong>Always-on VPN</strong> و <strong>مسدود کردن اتصال‌های بدون VPN</strong> را فعال کنید.",
   "KILL_SWITCH_BLOCKING_MSG": "Kill Switch اینترنت را مسدود کرده است.",
+  "SYSTEM_PROXY_MSG": "در ویندوز یک پروکسی تنظیم شده است. برنامه‌هایی که از آن استفاده می‌کنند ممکن است به‌جای VPN از طریق آن متصل شوند.",
   "KILL_SWITCH_WAY_OUT_WINDOWS": "اگر {appName} هنگام مسدود بودن اینترنت باز نشد، منوی Start را باز کنید و «{shortcutName}» را انتخاب کنید. حذف نصب {appName} نیز آن را خاموش می‌کند.",
   "KILL_SWITCH_WAY_OUT_LINUX": "اگر {appName} هنگام مسدود بودن اینترنت باز نشد، در منوی برنامه‌ها روی {appName} راست‌کلیک کنید و «{actionName}» را انتخاب کنید، یا این فرمان را اجرا کنید: {command}. حذف نصب {appName} نیز آن را خاموش می‌کند.",
   "KILL_SWITCH_OFF_DESC": "هرگز دسترسی به اینترنت را مسدود نمی‌کند.",

@@ -251,6 +251,7 @@
   "KILL_SWITCH_HOW_TO_TURN_ON_STEP_2": "找到 <strong>{appName}</strong> 并点击 <span class=\"text-label-large\">{icon}</span>",
   "KILL_SWITCH_HOW_TO_TURN_ON_STEP_3": "启用 <strong>Always-on VPN</strong> 和 <strong>阻止无 VPN 的连接</strong>",
   "KILL_SWITCH_BLOCKING_MSG": "Kill Switch 正在阻止互联网连接。",
+  "SYSTEM_PROXY_MSG": "Windows 已设置代理。使用该代理的应用可能会经由代理而非 VPN 连接。",
   "KILL_SWITCH_WAY_OUT_WINDOWS": "如果在互联网被阻止时 {appName} 无法打开，请打开“开始”菜单并选择“{shortcutName}”。卸载 {appName} 也会将其关闭。",
   "KILL_SWITCH_WAY_OUT_LINUX": "如果在互联网被阻止时 {appName} 无法打开，请在应用菜单中右键单击 {appName} 并选择“{actionName}”，或运行：{command}。卸载 {appName} 也会将其关闭。",
   "KILL_SWITCH_OFF_DESC": "从不阻止互联网访问。",
