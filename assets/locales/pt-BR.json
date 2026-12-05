@@ -654,6 +654,8 @@
   "PRIVACY": "Privacidade",
   "PRIVACY_DESC": "Controle os dados de uso que o app envia e leia nossa política de privacidade.",
   "PRIVACY_POLICY": "Política de Privacidade",
+  "CREDITS": "Créditos",
+  "CREDITS_ENGINE_DESC": "{appName} é baseado no VpnHood! ENGINE, de código aberto sob a licença GNU LGPL 2.1.",
   "TERMS_OF_USE": "Termos de Uso",
   "ACCEPT_LICENSE_NOTICE": "Ao selecionar Aceitar e continuar, você concorda com:",
   "SCAN_QR_TO_OPEN": "Escaneie o código com a câmera do celular ou acesse o link abaixo pelo navegador.",
