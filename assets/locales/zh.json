@@ -237,6 +237,7 @@
   "CANCEL_ANYTIME_IN_STORE": "可随时在应用商店的订阅设置中取消。",
   "AUTOMATIC_UPDATES": "自动更新",
   "AUTOMATIC_UPDATES_DESC": "自动保持应用为最新版本。更新会在 VPN 断开连接时安装。",
+  "AUTOMATIC_UPDATES_ROUTER_DESC": "自动保持应用为最新版本。更新会在路由器时间 {time} 左右安装，已连接的 VPN 随后会重新连接。",
   "ALWAYS_ON": "始终开启",
   "ALWAYS_ON_COLORED": "<span class=\"text-promote-premium-color-premium\">始终</span>开启",
   "ALWAYS_ON_DESC": "即使在重启或网络变化后，也始终保持设备连接 VPN。",

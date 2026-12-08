@@ -237,6 +237,7 @@
   "CANCEL_ANYTIME_IN_STORE": "Mağaza ayarlarınızdan istediğiniz an iptal edin.",
   "AUTOMATIC_UPDATES": "Otomatik Güncellemeler",
   "AUTOMATIC_UPDATES_DESC": "Uygulamayı kendiliğinden güncel tutar. Güncellemeler, VPN bağlı değilken yüklenir.",
+  "AUTOMATIC_UPDATES_ROUTER_DESC": "Uygulamayı kendiliğinden güncel tutar. Güncellemeler yönlendiricinin saatine göre {time} civarında yüklenir ve bağlı olan VPN ardından yeniden bağlanır.",
   "ALWAYS_ON": "Her Zaman Açık",
   "ALWAYS_ON_COLORED": "<span class=\"text-promote-premium-color-premium\">Her zaman</span> etkin",
   "ALWAYS_ON_DESC": "Cihazı her zaman VPN’e bağlı tutar; yeniden başlatma veya ağ değişiminden sonra bile.",

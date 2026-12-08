@@ -237,6 +237,7 @@
   "CANCEL_ANYTIME_IN_STORE": "إلغاء الاشتراك في أي وقت من إعدادات المتجر.",
   "AUTOMATIC_UPDATES": "التحديثات التلقائية",
   "AUTOMATIC_UPDATES_DESC": "يُبقي التطبيق محدَّثاً تلقائياً. تُثبَّت التحديثات عندما يكون الـ VPN غير متصل.",
+  "AUTOMATIC_UPDATES_ROUTER_DESC": "يُبقي التطبيق محدَّثاً تلقائياً. تُثبَّت التحديثات نحو الساعة {time} بحسب ساعة الموجّه، ثم يُعاد اتصال الـ VPN إن كان متصلاً.",
   "ALWAYS_ON": "دائما متصل",
   "ALWAYS_ON_COLORED": "<span class=\"text-promote-premium-color-premium\">دائمًا</span> مفعّل",
   "ALWAYS_ON_DESC": "يبقي الجهاز متصلاً بـ VPN في جميع الأوقات، حتى بعد إعادة التشغيل أو تغييرات الشبكة.",

@@ -237,6 +237,7 @@
   "CANCEL_ANYTIME_IN_STORE": "स्टोर की सब्सक्रिप्शन सेटिंग्स से कभी भी रद्द करें।",
   "AUTOMATIC_UPDATES": "स्वचालित अपडेट",
   "AUTOMATIC_UPDATES_DESC": "ऐप को अपने आप अप-टू-डेट रखता है। अपडेट तब इंस्टॉल होते हैं जब VPN डिस्कनेक्ट होता है।",
+  "AUTOMATIC_UPDATES_ROUTER_DESC": "ऐप को अपने आप अप-टू-डेट रखता है। अपडेट राउटर की घड़ी के अनुसार लगभग {time} पर इंस्टॉल होते हैं, और कनेक्टेड VPN उसके बाद फिर से कनेक्ट हो जाता है।",
   "ALWAYS_ON": "हमेशा चालू",
   "ALWAYS_ON_COLORED": "<span class=\"text-promote-premium-color-premium\">हमेशा</span> चालू",
   "ALWAYS_ON_DESC": "डिवाइस को VPN से लगातार जुड़े रहने देता है — रीस्टार्ट या नेटवर्क बदलने के बाद भी।",

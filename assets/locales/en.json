@@ -237,6 +237,7 @@
   "CANCEL_ANYTIME_IN_STORE": "Cancel anytime in your store's subscription settings.",
   "AUTOMATIC_UPDATES": "Automatic Updates",
   "AUTOMATIC_UPDATES_DESC": "Keeps the app up to date by itself. Updates install while the VPN is disconnected.",
+  "AUTOMATIC_UPDATES_ROUTER_DESC": "Keeps the app up to date by itself. Updates install around {time} by the router's clock, and a connected VPN reconnects after.",
   "ALWAYS_ON": "Always On",
   "ALWAYS_ON_COLORED": "Always <span class=\"text-promote-premium-color-premium\">On</span>",
   "ALWAYS_ON_DESC": "Keeps device connected to the VPN at all times, even after restarts or network changes.",

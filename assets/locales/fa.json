@@ -237,6 +237,7 @@
   "CANCEL_ANYTIME_IN_STORE": "لغو آسان در هر زمان از تنظیمات اشتراک فروشگاه.",
   "AUTOMATIC_UPDATES": "به‌روزرسانی خودکار",
   "AUTOMATIC_UPDATES_DESC": "برنامه را خودبه‌خود به‌روز نگه می‌دارد. به‌روزرسانی‌ها وقتی نصب می‌شوند که VPN قطع است.",
+  "AUTOMATIC_UPDATES_ROUTER_DESC": "برنامه را خودبه‌خود به‌روز نگه می‌دارد. به‌روزرسانی‌ها حدود ساعت {time} به وقت روتر نصب می‌شوند و VPN اگر وصل بوده، دوباره وصل می‌شود.",
   "ALWAYS_ON": "همیشه روشن",
   "ALWAYS_ON_COLORED": "<span class=\"text-promote-premium-color-premium\">همیشه</span> فعال",
   "ALWAYS_ON_DESC": "دستگاه را همیشه به VPN متصل نگه می‌دارد، حتی پس از راه‌اندازی مجدد یا تغییر شبکه.",
