@@ -27,7 +27,7 @@ nothing can depend on it by accident; the rule is about the reference itself.
 | `assets/locales/<culture>.json`, `locales/index.json` | the words, one file per language, and the list of languages | `Strings` in `VpnHood.AppUi.Common` |
 | `assets/countries/<language>.json` | each country's name by its code, one file per language | `CountryNames` in `VpnHood.AppUi.Common` |
 | `vh_translator/`, `.config/dotnet-tools.json` | the translator's setup for the words: its config, each language's prompt (the names and terms it keeps) and the watches (the English each translation was made from); the tool's version | `vhtranslator`, run by hand — see "The words" |
-| `assets/fonts/*.ttf`, `fonts/index.json` | the faces, and the list of them | `AppFontCollection` in the Avalonia UI |
+| `assets/fonts/*.ttf`, `fonts/index.json` | the faces, and the list of them: Poppins for the text, Vazirmatn for Persian, Noto Sans Arabic for Arabic, and the icon font | `AppFontCollection` in the Avalonia UI, which keeps Persian's and Arabic's faces in a collection of their own so that each language draws with its own (`AppFonts` in `VpnHood.AppUi.Common` names them) |
 | `_cut-icon-font.py` | the cut of `assets/fonts/MaterialDesignIcons.ttf` to the icons the UI names | run by hand — see "The icon font" |
 | `assets/browser-fonts/*.ttf`, `browser-fonts/index.json` | the faces only a browser page loads, cut by `_cut-browser-fonts.py`: Russian and Chinese, which an app draws with its OS's fonts and no browser lends a page | `AppAssets` in the Avalonia UI, on a browser page alone |
 | `_cut-browser-fonts.py` | the cut of those two faces | run by hand — see "The words" |
@@ -123,6 +123,15 @@ python _cut-icon-font.py # fails on a code point the font has not
 
 `assets/browser-fonts/` is cut here too, from Noto Sans and Noto Sans SC under the SIL Open Font
 License, the licence and copyright being in each face's name table ("The words").
+
+## The Persian face
+
+Persian is drawn with [Vazirmatn](https://github.com/rastikerdar/vazirmatn) 33.003, the Regular and Bold
+faces of its Farsi-digits build (`Vazirmatn-FD-*.ttf`, from the release's `misc/Farsi-Digits/fonts/ttf`),
+which draws the digits 0-9 as Persian ones where Vazirmatn is the first face, as on a web page. It is under
+the SIL Open Font License 1.1, kept beside the faces as `assets/fonts/Vazirmatn-OFL.txt`. A UI finds Persian's
+and Arabic's faces by the family names `AppFonts` (`VpnHood.AppUi.Common`) gives them, so a face put in their
+place under another name is named there too.
 
 ## Publishing the package
 
