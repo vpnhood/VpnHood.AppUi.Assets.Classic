@@ -634,6 +634,7 @@
   "LEARN_MORE_ABOUT_THIS_ISSUE": "تعرّف على المزيد حول هذه المشكلة",
   "FREE_SERVERS_DISRUPTIONS": "انقطاعات الخوادم المجانية",
   "NOT_SUPPORTED_BY_SERVER": "غير مدعوم من الخادم",
+  "BLOCKED_ON_THIS_NETWORK": "محظور على هذه الشبكة",
   "OPEN_VPN_SETTINGS": "افتح إعدادات VPN",
   "DNS": "DNS",
   "DNS_DESC": "قم بإدارة كيفية حل عناوين المواقع من خلال إعداد DNS الخاص ومحول DNS.",

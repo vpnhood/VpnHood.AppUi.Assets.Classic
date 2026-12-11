@@ -634,6 +634,7 @@
   "LEARN_MORE_ABOUT_THIS_ISSUE": "इस समस्या के बारे में अधिक जानें",
   "FREE_SERVERS_DISRUPTIONS": "मुफ़्त सर्वर में रुकावटें",
   "NOT_SUPPORTED_BY_SERVER": "सर्वर द्वारा समर्थित नहीं",
+  "BLOCKED_ON_THIS_NETWORK": "इस नेटवर्क पर अवरुद्ध",
   "OPEN_VPN_SETTINGS": "VPN सेटिंग्स खोले",
   "DNS": "DNS",
   "DNS_DESC": "वेबसाइट पतों को कैसे हल किया जाए, इसे प्राइवेट DNS और एडैप्टर DNS को कॉन्फ़िगर करके प्रबंधित करें।",

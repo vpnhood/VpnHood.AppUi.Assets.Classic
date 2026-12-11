@@ -634,6 +634,7 @@
   "LEARN_MORE_ABOUT_THIS_ISSUE": "Scopri di più su questo problema",
   "FREE_SERVERS_DISRUPTIONS": "Interruzioni dei server gratuiti",
   "NOT_SUPPORTED_BY_SERVER": "Non supportato dal server",
+  "BLOCKED_ON_THIS_NETWORK": "Bloccato su questa rete",
   "OPEN_VPN_SETTINGS": "Apri impostazioni VPN",
   "DNS": "DNS",
   "DNS_DESC": "Gestisci come vengono risolti gli indirizzi dei siti web configurando DNS privato e DNS adattatore.",

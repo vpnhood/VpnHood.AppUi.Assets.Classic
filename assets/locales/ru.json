@@ -634,6 +634,7 @@
   "LEARN_MORE_ABOUT_THIS_ISSUE": "Узнайте больше об этой проблеме",
   "FREE_SERVERS_DISRUPTIONS": "Перебои в работе бесплатных серверов",
   "NOT_SUPPORTED_BY_SERVER": "Не поддерживается сервером",
+  "BLOCKED_ON_THIS_NETWORK": "Заблокирован в этой сети",
   "OPEN_VPN_SETTINGS": "Открыть настройки VPN",
   "DNS": "DNS",
   "DNS_DESC": "Управляйте разрешением адресов веб-сайтов, настраивая приватный DNS и DNS адаптера.",

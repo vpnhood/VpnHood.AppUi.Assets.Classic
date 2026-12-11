@@ -634,6 +634,7 @@
   "LEARN_MORE_ABOUT_THIS_ISSUE": "بیشتر در مورد این مشکل بیاموزید",
   "FREE_SERVERS_DISRUPTIONS": "اختلالات سرورهای رایگان",
   "NOT_SUPPORTED_BY_SERVER": "توسط سرور پشتیبانی نمی‌شود",
+  "BLOCKED_ON_THIS_NETWORK": "در این شبکه مسدود است",
   "OPEN_VPN_SETTINGS": "باز کردن تنظیمات VPN",
   "DNS": "DNS",
   "DNS_DESC": "نحوه‌ی تبدیل آدرس‌های وب‌سایت را با پیکربندی DNS خصوصی و DNS آداپتور مدیریت کنید.",

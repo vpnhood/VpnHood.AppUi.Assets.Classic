@@ -634,6 +634,7 @@
   "LEARN_MORE_ABOUT_THIS_ISSUE": "了解有关此问题的更多信息",
   "FREE_SERVERS_DISRUPTIONS": "免费服务器中断",
   "NOT_SUPPORTED_BY_SERVER": "服务器不支持",
+  "BLOCKED_ON_THIS_NETWORK": "已被此网络屏蔽",
   "OPEN_VPN_SETTINGS": "打开 VPN 设置",
   "DNS": "DNS",
   "DNS_DESC": "通过配置专用 DNS 和适配器 DNS 来管理网站地址的解析方式。",

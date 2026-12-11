@@ -634,6 +634,7 @@
   "LEARN_MORE_ABOUT_THIS_ISSUE": "Bu sorun hakkında daha fazla bilgi edinin",
   "FREE_SERVERS_DISRUPTIONS": "Ücretsiz sunucu kesintileri",
   "NOT_SUPPORTED_BY_SERVER": "Sunucu tarafından desteklenmiyor",
+  "BLOCKED_ON_THIS_NETWORK": "Bu ağda engelleniyor",
   "OPEN_VPN_SETTINGS": "VPN ayarlarını aç",
   "DNS": "DNS",
   "DNS_DESC": "Web sitesi adreslerinin nasıl çözüleceğini Özel DNS ve Adaptör DNS ayarlarıyla yönetin.",

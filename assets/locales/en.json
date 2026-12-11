@@ -634,6 +634,7 @@
   "LEARN_MORE_ABOUT_THIS_ISSUE": "Learn more about this issue",
   "FREE_SERVERS_DISRUPTIONS": "Free servers disruptions",
   "NOT_SUPPORTED_BY_SERVER": "Not supported by server",
+  "BLOCKED_ON_THIS_NETWORK": "Blocked on this network",
   "OPEN_VPN_SETTINGS": "Open VPN settings",
   "DNS": "DNS",
   "DNS_DESC": "Manage how website addresses are resolved by configuring Private DNS and Adapter DNS.",
