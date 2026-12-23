@@ -2,7 +2,7 @@ Persian (fa):
 - "tap"/"press" a button or icon → «فشار دهید»; noun forms likewise from «فشار دادن».
   Never «ضربه بزنید», «ضربه زدن», or «لمس کنید».
 - Split tunneling → «تونل‌زنی تفکیکی» (never «تونل‌زنی هوشمند» or «تونل تقسیم‌شده»); Split DNS → «DNS تفکیکی».
-- The Connect and Disconnect buttons → «وصل کن» and «قطع کن», the command form (never «وصل شدن», «قطع کردن», «وصل شو» or «قطع شو»). The state they lead to stays «وصل شده» and «وصل نیست».
+- The Connect and Disconnect buttons → «وصل کن» and «قطع کن», the command form (never «وصل شدن», «قطع کردن», «وصل شو» or «قطع شو»). The buttons built on them follow: Reconnect «دوباره وصل کن», Change and reconnect «تغییر بده و دوباره وصل کن», Exit & Disconnect «قطع کن و خارج شو». The state they lead to stays «وصل شده» and «وصل نیست».
 - DNS stays Latin, never «دی‌ان‌اس».
 - Protocol → «پروتکل», the home screen's row too; never «روش اتصال», which PLAN_REJECTED_MSG uses for the way a user connects (free, ad or Premium).
 - access key → «کلید دسترسی». ADD_ACCESS_KEY_SUBTITLE alone adds «(کانفیگ VpnHood)» after it, as کانفیگ is what Iranians call such a string: keep it there and add it nowhere else.
