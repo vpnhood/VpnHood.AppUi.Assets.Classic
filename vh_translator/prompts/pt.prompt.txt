@@ -14,4 +14,4 @@ European Portuguese (pt): Portuguese as written in Portugal (AO90 spelling), nev
   "Definições rápidas".
 - Premium keeps its capital (código Premium, servidores Premium). Features = funcionalidades · default = predefinido (never padrão) ·
   Bad = Mau · Poor = Fraco · Status = Estado · Oops = Ups · only = apenas · order = encomenda · enter (a value) = introduzir ·
-  type = escrever · scan a code = ler · Quick Settings tile = atalho · backup code = código de reserva · Upgrade = Atualizar.
+  type = escrever · scan a code = ler · Quick Settings tile = atalho · backup code = código de reserva · Upgrade = Fazer upgrade (Atualizar is Update).
