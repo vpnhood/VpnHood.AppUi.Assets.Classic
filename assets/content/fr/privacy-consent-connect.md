@@ -6,6 +6,7 @@ auto_translated: true
 ---
 {appName} est un VPN que vous pouvez utiliser sans compte. En résumé :
 
+- L'application utilise le service VPN de votre appareil (VpnService sur Android) pour envoyer votre trafic à nos serveurs par un tunnel chiffré.
 - Nous n'enregistrons pas votre navigation. Nos serveurs n'analysent jamais votre trafic à la recherche des domaines ou des URL que vous visitez, et n'enregistrent jamais les adresses vers lesquelles vos connexions sont dirigées.
 - Pour se connecter, l'application envoie à nos serveurs un identifiant client, l'accès qu'elle utilise, l'identifiant et la version de l'application, votre système d'exploitation, l'emplacement de serveur que vous avez choisi et la dernière évaluation que vous avez donnée dans l'application, le cas échéant. Nous les conservons avec le volume de trafic que vous utilisez et le pays que nous déterminons à partir de votre adresse IP, afin de faire fonctionner le service, de faire respecter les quotas, de prévenir les abus et de comptabiliser l'utilisation du service.
 - Votre adresse IP, vos heures de connexion et les ports vers lesquels vos connexions sont dirigées restent 30 jours dans les journaux du serveur, qui servent à détecter les pannes et à donner suite aux signalements d'abus et de violation du droit d'auteur.

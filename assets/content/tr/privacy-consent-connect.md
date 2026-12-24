@@ -6,6 +6,7 @@ auto_translated: true
 ---
 {appName}, hesap olmadan kullanabileceğiniz bir VPN'dir. Kısaca:
 
+- Uygulama, trafiğinizi şifreli bir tünel üzerinden sunucularımıza göndermek için cihazınızın VPN hizmetini (Android'de VpnService) kullanır.
 - İnternette gezinmenizi kaydetmeyiz. Sunucularımız, ziyaret ettiğiniz alan adlarını veya URL'leri bulmak için trafiğinizi asla incelemez ve bağlantılarınızın gittiği adresleri asla kaydetmez.
 - Bağlanmak için uygulama sunucularımıza bir İstemci Kimliği (Client ID), kullandığı erişimi, uygulama kimliğini ve sürümünü, işletim sisteminizi, seçtiğiniz sunucu konumunu ve varsa uygulamada en son yaptığınız değerlendirmeyi gönderir. Bunları, kullandığınız trafik miktarı ve IP adresinizden tespit ettiğimiz ülkeyle birlikte; hizmeti çalıştırmak, kotaları uygulamak, kötüye kullanımı önlemek ve hizmetin nasıl kullanıldığına dair sayım yapmak için saklarız.
 - IP adresiniz, bağlantı zamanlarınız ve bağlantılarınızın gittiği portlar sunucu günlüklerinde 30 gün boyunca tutulur; hataları bulmak ve kötüye kullanım ile telif hakkı ihlali bildirimlerine göre işlem yapmak için kullanılır.

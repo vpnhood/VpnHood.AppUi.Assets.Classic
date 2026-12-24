@@ -6,6 +6,7 @@ auto_translated: true
 ---
 O {appName} é uma VPN que pode usar sem uma conta. Em resumo:
 
+- A app usa o serviço VPN do seu dispositivo (VpnService no Android) para enviar o seu tráfego para os nossos servidores através de um túnel encriptado.
 - Não registamos a sua navegação. Os nossos servidores nunca inspecionam o seu tráfego à procura dos domínios ou URLs que visita e nunca registam os endereços para onde as suas ligações se dirigem.
 - Para se ligar, a app envia aos nossos servidores um ID de cliente, o acesso que esta usa, o ID e a versão da app, o seu sistema operativo, a localização de servidor que escolheu e a última avaliação que deu na app, se existir. Guardamo-los juntamente com a quantidade de tráfego que usa e o país que identificamos a partir do seu endereço IP, para operar o serviço, fazer cumprir as quotas, prevenir abusos e contabilizar a forma como o serviço é usado.
 - O seu endereço IP, as horas de ligação e as portas para onde as suas ligações se dirigem ficam nos logs do servidor durante 30 dias e são usados para encontrar falhas e para dar seguimento a denúncias de abuso e a notificações de violação de direitos de autor.

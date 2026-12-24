@@ -5,6 +5,7 @@ translate_prompt: "Legal disclosure shown on first run. Translate literally and 
 
 {appName} is a VPN you can use without an account. In brief:
 
+- The app uses your device's VPN service (VpnService on Android) to send your traffic through an encrypted tunnel to our servers.
 - We do not record your browsing. Our servers never inspect your traffic for the domains or URLs you visit, and never record the addresses your connections go to.
 - To connect, the app sends our servers a Client ID, the access it uses, the app ID and version, your operating system, the server location you chose, and the rating you last gave in the app, if any. We keep them with the amount of traffic you use and the country we look up from your IP address, to run the service, enforce quotas, prevent abuse, and count how the service is used.
 - Your IP address, connection times and the ports your connections go to stay in server logs for 30 days, used to find faults and to act on abuse and copyright-infringement notices.
