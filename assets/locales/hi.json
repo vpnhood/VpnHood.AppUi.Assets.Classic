@@ -242,6 +242,8 @@
   "ALWAYS_ON_COLORED": "<span class=\"text-promote-premium-color-premium\">हमेशा</span> चालू",
   "ALWAYS_ON_DESC": "डिवाइस को VPN से लगातार जुड़े रहने देता है — रीस्टार्ट या नेटवर्क बदलने के बाद भी।",
   "ALWAYS_ON_PREMIUM_DESC": "आपको सुरक्षित रखने के लिए आपका वीपीएन कनेक्शन ड्रॉप होने पर स्वचालित रूप से पुनः कनेक्ट हो जाता है।",
+  "ALWAYS_ON_PAUSED": "रुका हुआ",
+  "ALWAYS_ON_PAUSED_MSG": "कनेक्ट करने या डिवाइस रीस्टार्ट करने तक ‘हमेशा चालू’ रुका रहेगा",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_1": "अपने डिवाइस पर VPN सेटिंग्स खोलें।",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_2": "<strong>{appName}</strong> ढूंढें और <span class=\"text-label-large\">{icon}</span> पर टैप करें",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_3": "<strong>हमेशा-ऑन VPN</strong> सक्षम करें",

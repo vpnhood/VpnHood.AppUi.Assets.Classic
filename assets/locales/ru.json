@@ -242,6 +242,8 @@
   "ALWAYS_ON_COLORED": "<span class=\"text-promote-premium-color-premium\">Всегда</span> активен",
   "ALWAYS_ON_DESC": "Поддерживает постоянное подключение устройства к VPN, даже после перезагрузки или смены сети.",
   "ALWAYS_ON_PREMIUM_DESC": "Ваш VPN автоматически переподключается при обрыве соединения, чтобы обеспечить вашу защиту.",
+  "ALWAYS_ON_PAUSED": "Приостановлено",
+  "ALWAYS_ON_PAUSED_MSG": "Режим «Всегда включен» приостановлен, пока вы не подключитесь или не перезагрузите устройство",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_1": "Откройте настройки VPN на вашем устройстве.",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_2": "Найдите <strong>{appName}</strong> и нажмите <span class=\"text-label-large\">{icon}</span>",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_3": "Включите <strong>Всегда активный VPN</strong>",

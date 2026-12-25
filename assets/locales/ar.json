@@ -242,6 +242,8 @@
   "ALWAYS_ON_COLORED": "<span class=\"text-promote-premium-color-premium\">دائمًا</span> مفعّل",
   "ALWAYS_ON_DESC": "يبقي الجهاز متصلاً بـ VPN في جميع الأوقات، حتى بعد إعادة التشغيل أو تغييرات الشبكة.",
   "ALWAYS_ON_PREMIUM_DESC": "يعيد اتصال VPN تلقائيًا إذا انقطع الاتصال للحفاظ على حمايتك.",
+  "ALWAYS_ON_PAUSED": "متوقف مؤقتًا",
+  "ALWAYS_ON_PAUSED_MSG": "«دائما متصل» متوقف مؤقتًا حتى تتصل أو تعيد تشغيل الجهاز",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_1": "افتح إعدادات VPN على جهازك.",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_2": "ابحث عن <strong>{appName}</strong> واضغط على <span class=\"text-label-large\">{icon}</span>",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_3": "فعّل <strong>VPN دائم التشغيل</strong>",

@@ -242,6 +242,8 @@
   "ALWAYS_ON_COLORED": "<span class=\"text-promote-premium-color-premium\">始终</span>开启",
   "ALWAYS_ON_DESC": "即使在重启或网络变化后，也始终保持设备连接 VPN。",
   "ALWAYS_ON_PREMIUM_DESC": "如果连接中断，您的VPN会自动重新连接，以确保您的安全。",
+  "ALWAYS_ON_PAUSED": "已暂停",
+  "ALWAYS_ON_PAUSED_MSG": "“始终开启”已暂停，连接或重启设备后恢复",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_1": "打开设备上的 VPN 设置。",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_2": "找到 <strong>{appName}</strong> 并点击 <span class=\"text-label-large\">{icon}</span>",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_3": "启用 <strong>始终开启 VPN</strong>",

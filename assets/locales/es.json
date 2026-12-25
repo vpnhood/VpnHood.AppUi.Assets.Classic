@@ -242,6 +242,8 @@
   "ALWAYS_ON_COLORED": "<span class=\"text-promote-premium-color-premium\">Siempre</span> activo",
   "ALWAYS_ON_DESC": "Mantiene el dispositivo conectado a la VPN en todo momento, incluso tras reinicios o cambios de red.",
   "ALWAYS_ON_PREMIUM_DESC": "Tu VPN se reconecta automáticamente si la conexión se interrumpe para mantenerte protegido.",
+  "ALWAYS_ON_PAUSED": "En pausa",
+  "ALWAYS_ON_PAUSED_MSG": "«Siempre encendido» está en pausa hasta que te conectes o reinicies el dispositivo",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_1": "Abre la configuración de VPN en tu dispositivo.",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_2": "Busca <strong>{appName}</strong> y toca <span class=\"text-label-large\">{icon}</span>",
   "ALWAYS_ON_HOW_TO_TURN_ON_STEP_3": "Activa la opción <strong>VPN siempre activa</strong>",
