@@ -714,7 +714,6 @@
   "TV_UNREACHABLE_TITLE": "TV'nize ulaşılamıyor",
   "TV_UNREACHABLE_DESC": "TV'de Ayarlar'ı açarak Uzaktan Erişim'i yeniden gösterin ve bu cihazı TV ile aynı ağda tutun. Bu sayfa TV'ye ulaştığında otomatik olarak devam eder; etmezse TV'deki kodu yeniden tarayın.",
   "SIGN_IN_ON_YOUR_PHONE": "Telefonunuzdan giriş yapın",
-  "SIGN_IN_TYPE_ON_YOUR_PHONE": "Bunun yerine telefonunuzda yazın",
   "REMOTE_ACCESS_HINT_SIGN_IN": "Telefonunuzda menüyü açın ve oturum açın.",
   "REMOTE_ACCESS_PASSWORD_DESC": "Ağınızda bu uygulamayı açan herkese sorulur.",
   "REMOTE_ACCESS_SET_PASSWORD_TITLE": "Şifre belirleyin",

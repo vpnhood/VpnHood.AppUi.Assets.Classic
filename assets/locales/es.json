@@ -714,7 +714,6 @@
   "TV_UNREACHABLE_TITLE": "No se puede conectar con tu televisor",
   "TV_UNREACHABLE_DESC": "En el televisor, abre Configuraciones para volver a mostrar Acceso remoto, y mantén este dispositivo en la misma red que el televisor. Esta página continuará automáticamente en cuanto pueda conectarse con el televisor; si no, vuelve a escanear el código del televisor.",
   "SIGN_IN_ON_YOUR_PHONE": "Inicia sesión en tu móvil",
-  "SIGN_IN_TYPE_ON_YOUR_PHONE": "O escríbelo en tu móvil",
   "REMOTE_ACCESS_HINT_SIGN_IN": "Abre el menú en tu teléfono e inicia sesión.",
   "REMOTE_ACCESS_PASSWORD_DESC": "Se pide a cualquiera de tu red que abra esta app.",
   "REMOTE_ACCESS_SET_PASSWORD_TITLE": "Establecer una contraseña",

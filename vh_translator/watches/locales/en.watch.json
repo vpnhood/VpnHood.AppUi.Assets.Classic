@@ -716,7 +716,6 @@
     "TV_UNREACHABLE_TITLE": "Can't reach your TV",
     "TV_UNREACHABLE_DESC": "On the TV, open Settings to show Remote Access again, and keep this device on the TV's network. This page carries on by itself once it reaches the TV; if not, scan the code on the TV again.",
     "SIGN_IN_ON_YOUR_PHONE": "Sign in on your phone",
-    "SIGN_IN_TYPE_ON_YOUR_PHONE": "Type it on your phone instead",
     "REMOTE_ACCESS_HINT_SIGN_IN": "On your phone, open the menu and sign in.",
     "REMOTE_ACCESS_PASSWORD_DESC": "Asked of anyone on your network who opens this app.",
     "REMOTE_ACCESS_SET_PASSWORD_TITLE": "Set a password",
